@@ -1,0 +1,275 @@
+:root{
+    --tamna: #0f2a3d;
+    --tirkiz: #167c80;
+    --svijetli-tirkiz: #6fd6cc;
+    --svijetla: #f3f6f8;
+    --siva: #5d6b75;
+    --razmak: 1rem;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.5;
+    background: var(--svijetla);
+    color: var(--tamna);
+    /* footer uvijek na dnu: body je flex kolona visoka bar kao ekran */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main{
+    flex: 1; /* main zauzima sav slobodan prostor i gura footer na dno */
+}
+
+a{
+    color: var(--tirkiz);
+}
+
+.site-header{
+    background-color: var(--tamna);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--razmak);
+    padding: 1rem clamp(0.5rem, 4vw, 4rem);
+}
+
+.brand{
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.brand span{
+    color: var(--svijetli-tirkiz);
+}
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--razmak);
+}
+
+.nav-list a{
+    color: white;
+    text-decoration: none;
+}
+
+.nav-list a:hover{
+    color: var(--svijetli-tirkiz);
+}
+
+.hero{
+    background-color: var(--tamna);
+    color: white;
+    padding: 3rem clamp(0.5rem, 4vw, 4rem);
+}
+
+.before-title{
+    color: var(--svijetli-tirkiz);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.hero h1{
+    font-size: 2.2rem;
+    margin: 0.5rem 0;
+}
+
+.hero-description{
+    max-width: 650px;
+    margin-bottom: 1.5rem;
+}
+
+.btn{
+    display: inline-block;
+    background-color: var(--tirkiz);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: #0f5d60;
+}
+
+.content{
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: calc(var(--razmak) + 1rem) var(--razmak);
+}
+
+h2{
+    margin: 1.5rem 0 0.75rem 0;
+}
+
+.uvod{
+    color: var(--siva);
+    margin-bottom: 1.5rem;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--razmak);
+}
+
+.card{
+    background-color: white;
+    border: 1px solid #ddd;
+    border-top: 5px solid var(--tirkiz);
+    border-radius: 10px;
+    padding: var(--razmak);
+}
+
+.card p{
+    color: var(--siva);
+}
+
+.card .cijena{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--tirkiz);
+    margin: 0.5rem 0;
+}
+
+form{
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 1.5rem;
+}
+
+fieldset{
+    border: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--razmak);
+    margin-bottom: var(--razmak);
+}
+
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+input, select{
+    padding: 0.5rem;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus{
+    border-color: var(--tirkiz);
+}
+
+:focus-visible{
+    outline: 3px solid #0b57d0;
+    outline-offset: 2px;
+}
+
+.greske{
+    background-color: #fbe9e7;
+    color: #a32010;
+    border-radius: 6px;
+    padding: var(--razmak) 2rem;
+    margin-bottom: var(--razmak);
+}
+
+.uspjeh{
+    background-color: #e3f3e8;
+    color: #2a7f62;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: var(--razmak);
+    margin-bottom: var(--razmak);
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    margin-bottom: 1.5rem;
+}
+
+caption{
+    text-align: left;
+    font-weight: bold;
+    padding: 0.5rem 0;
+}
+
+th, td{
+    border: 1px solid #ddd;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+thead th{
+    background-color: var(--tamna);
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+tbody tr:hover{
+    background-color: #eef7f7;
+}
+
+.najbolje{
+    background-color: #e3f3e8;
+    font-weight: bold;
+}
+
+.mala-forma{
+    display: flex;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: none;
+}
+
+.mala-forma input{
+    width: 90px;
+}
+
+.obrisi{
+    color: #a32010;
+}
+
+.site-footer{
+    background-color: var(--tamna);
+    color: #bbb;
+    padding: 1.5rem clamp(0.5rem, 4vw, 4rem);
+    margin-top: 2rem;
+}
+
+@media (min-width: 48rem){
+    .cards{
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    fieldset{
+        grid-template-columns: 1fr 1fr;
+    }
+}
