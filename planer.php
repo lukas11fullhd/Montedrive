@@ -5,7 +5,7 @@ require_once __DIR__ . '/konekcija.php';
 $sql = "SELECT vehicle_id, model, fuel_type, seats, luggage, daily_price, consumption FROM vehicle";
 $rezultat = mysqli_query($conn, $sql);
 
-//ako upit ne uspije, prekidamo stranicu
+//ako upit ne uspije prekidamo stranicu
 if (!$rezultat) {
     die('Greška pri izvršavanju upita: ' . mysqli_error($conn));
 }
