@@ -5,7 +5,7 @@ mysqli_report(MYSQLI_REPORT_OFF);
 // WampServer kod mene koristi MySQL na portu 3306, zato je 3306 peti argument
 $conn = mysqli_connect('localhost', 'root', '', 'rent_a_car', 3306);
 
-//ako konekcija ne uspije, prekidamo stranicu i ispisujemo gresku
+//ako konekcija ne uspije prekidamo stranicu i ispisujemo gresku
 if (!$conn) {
     die('Greška pri povezivanju sa bazom: ' . mysqli_connect_error());
 }
