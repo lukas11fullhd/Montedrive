@@ -66,7 +66,7 @@ function izracunaj(){
     tbody.textContent = "";
     document.getElementById('rezultat').style.display = "block";
 
-    //ako nijedno vozilo ne odgovara, javljamo poruku i ne crtamo tabelu
+    //ako nijedno vozilo ne odgovara javljamo poruku i ne crtamo tabelu
     if (odgovarajuca.length === 0){
         document.getElementById('preporuka').textContent = "Nemamo vozilo za toliko putnika i kofera.";
         return;
