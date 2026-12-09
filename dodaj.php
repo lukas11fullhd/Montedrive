@@ -1,4 +1,10 @@
 <?php
+$dozvoljene_adrese = ['127.0.0.1', '::1'];
+if (!in_array($_SERVER['REMOTE_ADDR'] ?? '', $dozvoljene_adrese, true)) {
+    http_response_code(403);
+    exit('Pristup dozvoljen samo sa localhosta.');
+}
+
 //niz za greske i poruka o uspjehu, plus prazne vrijednosti polja forme
 $greske = [];
 $uspjeh = '';
