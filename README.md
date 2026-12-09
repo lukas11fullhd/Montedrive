@@ -18,3 +18,5 @@ FAJLOVI
 - `dodaj.php` - unos novog vozila (INSERT)
 - `konekcija.php` - konekcija na bazu
 - `baza.sql` - tabele i početni podaci
+
+[Hostovani demo](https://wb.nevadaroleplay.eu)
